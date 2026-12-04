@@ -1,0 +1,1 @@
+Removed: the 'quick 5-minute meeting' feature; telemetry showed it never existed and never will.
